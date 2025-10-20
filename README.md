@@ -130,7 +130,7 @@ Os testes cobrem:
 
 1. Clone este repositório:
 ```bash
-git clone https://github.com/usuario/sprint4-soa-webservices.git
+git clone https://github.com/RodriguesEric134/Sprint4SOA.git
 ```
 2. Acesse a pasta do projeto:
 ```bash
